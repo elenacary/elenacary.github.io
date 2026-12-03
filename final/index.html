@@ -2,269 +2,288 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f5ef">
-  <title>The Everyday Edit — A little inspiration for everyday living</title>
-  <meta name="description" content="A curated edit of movement, style, recipes, interiors, and things worth knowing.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Everyday Edit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <div class="announcement">
-    A LITTLE INSPIRATION FOR EVERYDAY LIVING <span>✳</span> WELCOME TO THE EVERYDAY EDIT
-  </div>
+<header class="site-header">
+    <a class="logo" href="#" data-page="home">the everyday edit<span>.</span></a>
 
-  <header class="site-header">
-    <a class="brand" href="#home" data-page="home">
-      <span class="brand-name">the everyday <i>edit.</i></span>
-      <span class="brand-subtitle">A LIFE WELL COLLECTED</span>
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
 
     <nav class="main-nav" id="mainNav">
-      <button data-page="move">MOVE</button>
-      <button data-page="daily">DAILY EDIT</button>
-      <button data-page="recipes">RECIPES</button>
-      <button data-page="spaces">SPACES</button>
-      <button data-page="holiday">HOLIDAY</button>
-      <button data-page="daily-drop">THE DAILY DROP</button>
-      <button data-page="saved">SAVED <span id="savedCount">0</span></button>
+        <button data-page="move">MOVE</button>
+        <button data-page="daily">DAILY EDIT</button>
+        <button data-page="recipes">RECIPES</button>
+        <button data-page="spaces">SPACES</button>
+        <button data-page="holiday">HOLIDAY</button>
+        <button data-page="daily-drop">DAILY DROP</button>
+        <button data-page="saved">SAVED ♡</button>
     </nav>
 
     <button class="search-toggle" id="searchToggle" aria-label="Search">⌕</button>
-  </header>
+</header>
 
-  <div class="search-panel" id="searchPanel">
-    <div class="search-inner">
-      <input id="siteSearch" type="search" placeholder="Search outfits, recipes, workouts, spaces...">
-      <button id="searchClose" aria-label="Close search">×</button>
-    </div>
-    <div id="searchResults" class="search-results"></div>
-  </div>
+<div class="search-panel" id="searchPanel">
+    <input id="siteSearch" type="search" placeholder="Find something inspiring...">
+    <button id="searchClose">✕</button>
+    <div id="searchResults"></div>
+</div>
 
-  <main>
+<main>
 
     <!-- HOME -->
     <section class="page active" id="home">
-      <div class="home-intro">
-        <span class="eyebrow">A LITTLE BIT OF EVERYTHING</span>
-        <h1>Make room for<br><i>the good stuff.</i></h1>
-        <p>A collection of things to try, places to go, meals to make, and little ways to make everyday life feel more interesting.</p>
-        <button class="text-link" data-page="daily">EXPLORE THE EDIT <span>↗</span></button>
-      </div>
-
-      <div class="home-mosaic">
-        <button class="mosaic-item mosaic-large" data-page="daily">
-          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200" alt="Fashion and outfit inspiration">
-          <span class="mosaic-caption">01 / THE DAILY EDIT</span>
-          <span class="mosaic-title">Get dressed.<br>Go somewhere.</span>
-        </button>
-        <button class="mosaic-item mosaic-tall" data-page="spaces">
-          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1000" alt="Collected eclectic interior">
-          <span class="mosaic-caption">02 / SPACES</span>
-          <span class="mosaic-title">Rooms with<br>personality.</span>
-        </button>
-        <button class="mosaic-item mosaic-small" data-page="recipes">
-          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1000" alt="Fresh pasta dish">
-          <span class="mosaic-caption">03 / RECIPES</span>
-          <span class="mosaic-title">Something<br>good to eat.</span>
-        </button>
-        <button class="mosaic-item mosaic-small mosaic-blue" data-page="move">
-          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=1000" alt="Running outdoors">
-          <span class="mosaic-caption">04 / MOVE</span>
-          <span class="mosaic-title">Find your<br>kind of movement.</span>
-        </button>
-      </div>
-
-      <div class="home-note">
-        <span>✳</span>
-        <p>Consider this your little corner of the internet for finding inspiration in the everyday.</p>
-        <span>✳</span>
-      </div>
-
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">A FRESH LITTLE ROUNDUP</span>
-          <h2>What's on <i>our radar.</i></h2>
+        <div class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">A LITTLE INSPIRATION FOR EVERYDAY LIFE</p>
+                <h1>Make the everyday<br><em>a little more interesting.</em></h1>
+                <p class="hero-description">
+                    Your place for things to try, places to go, recipes to make,
+                    outfits to wear and spaces to love.
+                </p>
+                <button class="dark-button" data-page="daily-drop">EXPLORE THE DAILY DROP ↗</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000" alt="Fashion inspiration">
+                <span class="image-note">a life well collected.</span>
+            </div>
         </div>
-        <button class="text-link" data-page="daily-drop">THE DAILY DROP ↗</button>
-      </div>
-      <div class="card-grid" id="homeGrid"></div>
+
+        <div class="ticker">
+            <span>GOOD THINGS ARE HAPPENING</span>
+            <span>✳</span>
+            <span>FIND YOUR NEXT FAVORITE</span>
+            <span>✳</span>
+            <span>MAKE ROOM FOR FUN</span>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE EDIT</p>
+                <h2>What are we in the mood for?</h2>
+            </div>
+            <p class="heading-note">A little bit of everything, always.</p>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-tile tile-move" data-page="move">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800" alt="Fitness">
+                <span>01 / MOVE</span>
+            </button>
+            <button class="category-tile tile-daily" data-page="daily">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Fashion">
+                <span>02 / DAILY EDIT</span>
+            </button>
+            <button class="category-tile tile-recipes" data-page="recipes">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Food">
+                <span>03 / RECIPES</span>
+            </button>
+            <button class="category-tile tile-spaces" data-page="spaces">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800" alt="Interior">
+                <span>04 / SPACES</span>
+            </button>
+            <button class="category-tile tile-holiday" data-page="holiday">
+                <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=800" alt="Holiday">
+                <span>05 / HOLIDAY</span>
+            </button>
+            <button class="category-tile tile-drop" data-page="daily-drop">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800" alt="Events">
+                <span>06 / DAILY DROP</span>
+            </button>
+        </div>
+
+        <div class="feature-strip">
+            <div>
+                <p class="eyebrow">A QUICK LITTLE QUESTION</p>
+                <h2>Need a little direction?</h2>
+                <p>Let us help you decide what to cook, wear or do next.</p>
+            </div>
+            <button class="outline-button" data-quiz="mood">TAKE THE WHAT'S THE MOOD QUIZ ↗</button>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">FRESHLY PICKED</p>
+                <h2>A few things to get you started</h2>
+            </div>
+        </div>
+        <div class="card-grid" id="homeGrid"></div>
     </section>
 
     <!-- MOVE -->
     <section class="page" id="move">
-      <div class="page-hero move-hero">
-        <span class="eyebrow">MOVE YOUR WAY</span>
-        <h1>Find your <i>feel-good.</i></h1>
-        <p>Workouts, walks, classes, and little reminders that movement can look different every day.</p>
-      </div>
-      <div class="category-bar" data-filter-group="move">
-        <button class="filter-button active" data-collection-filter="all">Everything</button>
-        <button class="filter-button" data-collection-filter="Running">Running</button>
-        <button class="filter-button" data-collection-filter="Pilates">Pilates</button>
-        <button class="filter-button" data-collection-filter="Strength">Strength</button>
-        <button class="filter-button" data-collection-filter="Outdoors">Outdoors</button>
-        <button class="filter-button" data-collection-filter="Recovery">Recovery</button>
-      </div>
-      <div class="card-grid" id="moveGrid"></div>
+        <div class="page-banner banner-move">
+            <p class="eyebrow">MOVE YOUR WAY</p>
+            <h1>A little movement<br><em>goes a long way.</em></h1>
+            <p>Find a workout that fits your day, your energy and your mood.</p>
+        </div>
+        <div class="section-heading">
+            <div><p class="eyebrow">FIND YOUR FLOW</p><h2>Choose your kind of movement</h2></div>
+        </div>
+        <div class="filter-bar" data-filter-group="move">
+            <button class="filter-button selected" data-filter="all">All</button>
+            <button class="filter-button" data-filter="Pilates">Pilates</button>
+            <button class="filter-button" data-filter="Strength">Strength</button>
+            <button class="filter-button" data-filter="Running">Running</button>
+            <button class="filter-button" data-filter="Walking">Walking</button>
+        </div>
+        <div class="card-grid" id="moveGrid"></div>
+        <div class="quiz-callout">
+            <div><p class="eyebrow">NOT SURE WHAT TO DO?</p><h2>Find your workout mood.</h2><p>Answer a few questions and get an idea for your next workout.</p></div>
+            <button class="dark-button" data-quiz="workout">TAKE THE WORKOUT QUIZ ↗</button>
+        </div>
     </section>
 
     <!-- DAILY EDIT -->
     <section class="page" id="daily">
-      <div class="page-hero daily-hero">
-        <span class="eyebrow">STYLE / PLANS / LITTLE THINGS</span>
-        <h1>The Daily <i>Edit.</i></h1>
-        <p>Outfit inspiration, weekend plans, little rituals, and ideas for making the ordinary feel a little more special.</p>
-      </div>
-      <div class="category-bar" data-filter-group="daily">
-        <button class="filter-button active" data-collection-filter="all">Everything</button>
-        <button class="filter-button" data-collection-filter="Style">Style</button>
-        <button class="filter-button" data-collection-filter="Plans">Plans</button>
-        <button class="filter-button" data-collection-filter="Routine">Routines</button>
-      </div>
-      <div class="card-grid" id="dailyGrid"></div>
+        <div class="page-banner banner-daily">
+            <p class="eyebrow">GET DRESSED, HAVE FUN</p>
+            <h1>It's all in<br><em>the details.</em></h1>
+            <p>Outfit inspiration for wherever the day takes you.</p>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">WHAT'S THE OCCASION?</p><h2>Get dressed for it</h2></div></div>
+        <div class="filter-bar" data-filter-group="daily">
+            <button class="filter-button selected" data-filter="all">All</button>
+            <button class="filter-button" data-filter="Everyday">Everyday</button>
+            <button class="filter-button" data-filter="Date Night">Date Night</button>
+            <button class="filter-button" data-filter="Girls Night">Girls Night</button>
+            <button class="filter-button" data-filter="Game Day">Game Day</button>
+        </div>
+        <div class="card-grid" id="dailyGrid"></div>
+        <div class="quiz-callout">
+            <div><p class="eyebrow">CLOSET INSPIRATION</p><h2>What should I wear?</h2><p>Find an outfit direction for your next plans.</p></div>
+            <button class="dark-button" data-quiz="outfit">TAKE THE OUTFIT QUIZ ↗</button>
+        </div>
     </section>
 
     <!-- RECIPES -->
     <section class="page" id="recipes">
-      <div class="page-hero recipe-hero">
-        <span class="eyebrow">A LITTLE SOMETHING DELICIOUS</span>
-        <h1>The Recipe <i>Edit.</i></h1>
-        <p>Weeknight dinners, cozy seasonal favorites, fun treats, and recipes worth passing along.</p>
-      </div>
-      <div class="category-bar" data-filter-group="recipes">
-        <button class="filter-button active" data-collection-filter="all">Everything</button>
-        <button class="filter-button" data-collection-filter="Breakfast">Breakfast</button>
-        <button class="filter-button" data-collection-filter="Dinner">Dinner</button>
-        <button class="filter-button" data-collection-filter="Treats">Treats</button>
-      </div>
-      <div class="card-grid" id="recipesGrid"></div>
+        <div class="page-banner banner-recipes">
+            <p class="eyebrow">SOMETHING GOOD IS COOKING</p>
+            <h1>What's on<br><em>the menu?</em></h1>
+            <p>Weeknight dinners, feel-good lunches and something sweet.</p>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERY CRAVING</p><h2>Browse the recipes</h2></div></div>
+        <div class="filter-bar" data-filter-group="recipes">
+            <button class="filter-button selected" data-filter="all">All</button>
+            <button class="filter-button" data-filter="Breakfast">Breakfast</button>
+            <button class="filter-button" data-filter="Lunch">Lunch</button>
+            <button class="filter-button" data-filter="Dinner">Dinner</button>
+            <button class="filter-button" data-filter="Snack">Snacks</button>
+            <button class="filter-button" data-filter="Dessert">Dessert</button>
+        </div>
+        <div class="card-grid" id="recipesGrid"></div>
+        <div class="quiz-callout">
+            <div><p class="eyebrow">OPEN THE FRIDGE</p><h2>What's in your kitchen?</h2><p>Tell us what ingredients you have and get a dinner idea.</p></div>
+            <button class="dark-button" data-quiz="fridge">TAKE THE FRIDGE QUIZ ↗</button>
+        </div>
     </section>
 
     <!-- SPACES -->
     <section class="page" id="spaces">
-      <div class="page-hero spaces-hero">
-        <span class="eyebrow">ROOMS / OBJECTS / DETAILS</span>
-        <h1>Spaces to <i>love.</i></h1>
-        <p>Collected interiors, interesting details, color, art, and homes that feel like the people who live in them.</p>
-      </div>
-      <div class="category-bar" data-filter-group="spaces">
-        <button class="filter-button active" data-collection-filter="all">Everything</button>
-        <button class="filter-button" data-collection-filter="Interiors">Interiors</button>
-        <button class="filter-button" data-collection-filter="Living Spaces">Living rooms</button>
-        <button class="filter-button" data-collection-filter="Bedrooms">Bedrooms</button>
-        <button class="filter-button" data-collection-filter="Decor">Decor</button>
-        <button class="filter-button" data-collection-filter="Kitchens">Kitchens</button>
-      </div>
-      <div class="card-grid" id="spacesGrid"></div>
+        <div class="page-banner banner-spaces">
+            <p class="eyebrow">MAKE YOURSELF AT HOME</p>
+            <h1>Spaces that<br><em>feel like you.</em></h1>
+            <p>Collected rooms, little details and ideas for making a space your own.</p>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">ROOM BY ROOM</p><h2>Find your inspiration</h2></div></div>
+        <div class="filter-bar" data-filter-group="spaces">
+            <button class="filter-button selected" data-filter="all">All</button>
+            <button class="filter-button" data-filter="Bedroom">Bedroom</button>
+            <button class="filter-button" data-filter="Living Room">Living Room</button>
+            <button class="filter-button" data-filter="Kitchen">Kitchen</button>
+            <button class="filter-button" data-filter="Decor">Decor</button>
+        </div>
+        <div class="card-grid" id="spacesGrid"></div>
+        <div class="quiz-callout">
+            <div><p class="eyebrow">LET'S GET DECORATING</p><h2>What's your interior style?</h2><p>Find the look that feels most like home.</p></div>
+            <button class="dark-button" data-quiz="space">TAKE THE STYLE QUIZ ↗</button>
+        </div>
     </section>
 
     <!-- HOLIDAY -->
     <section class="page" id="holiday">
-      <div class="page-hero holiday-hero">
-        <span class="eyebrow">A SEASONAL LITTLE COLLECTION</span>
-        <h1>The Holiday <i>Edit.</i></h1>
-        <p>Festive outfits, thoughtful gifts, cozy recipes, decorating ideas, and reasons to celebrate.</p>
-      </div>
-      <div class="holiday-banner">
-        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=1400" alt="Christmas tree and holiday decorations">
-        <div>
-          <span class="eyebrow">THE MOST WONDERFUL TIME</span>
-          <h2>Make a little<br><i>magic.</i></h2>
-          <p>Ideas for making the season feel special.</p>
+        <div class="page-banner banner-holiday">
+            <p class="eyebrow">GIVE EVERY OCCASION A LITTLE EXTRA</p>
+            <h1>Make it<br><em>a celebration.</em></h1>
+            <p>Ideas for holidays, hosting, gifting and all the little moments in between.</p>
         </div>
-      </div>
-      <div class="category-bar" data-filter-group="holiday">
-        <button class="filter-button active" data-collection-filter="all">Everything</button>
-        <button class="filter-button" data-collection-filter="Decorating">Decorating</button>
-        <button class="filter-button" data-collection-filter="Style">Style</button>
-        <button class="filter-button" data-collection-filter="Gifting">Gifting</button>
-        <button class="filter-button" data-collection-filter="Recipes">Recipes</button>
-        <button class="filter-button" data-collection-filter="Hosting">Hosting</button>
-        <button class="filter-button" data-collection-filter="Activities">Activities</button>
-      </div>
-      <div class="card-grid" id="holidayGrid"></div>
+        <div class="section-heading"><div><p class="eyebrow">THE OCCASION EDIT</p><h2>Celebrate the little things</h2></div></div>
+        <div class="card-grid" id="holidayGrid"></div>
     </section>
 
     <!-- DAILY DROP -->
     <section class="page" id="daily-drop">
-      <div class="drop-hero">
-        <span class="eyebrow">YOUR DAILY DOSE OF WHAT'S NEW</span>
-        <h1>The Daily <i>Drop.</i></h1>
-        <p>New things to watch, interesting things to read, places to go, and plans worth putting on the calendar.</p>
-        <div class="drop-date">THE DECEMBER EDITION <span>✳</span> COLUMBIA, SOUTH CAROLINA</div>
-      </div>
-
-      <div class="drop-feature">
-        <div class="drop-feature-copy">
-          <span class="eyebrow">THE EDITOR'S PICK</span>
-          <h2>A little more fun in your everyday.</h2>
-          <p>Consider this your curated catch-up: a few things worth knowing, a few things worth doing, and a few ideas for the week ahead.</p>
-          <button class="text-link" data-drop-filter="all">EXPLORE THE DROP ↗</button>
+        <div class="page-banner banner-drop">
+            <p class="eyebrow">YOUR LITTLE DOSE OF WHAT'S NEW</p>
+            <h1>The Daily<br><em>Drop.</em></h1>
+            <p>Things to watch, read, follow, visit and add to your calendar.</p>
         </div>
-        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=1200" alt="Colorful holiday home inspiration">
-      </div>
-
-      <div class="drop-toolbar">
-        <div class="drop-filters">
-          <button class="drop-filter active" data-drop-filter="all">Everything</button>
-          <button class="drop-filter" data-drop-filter="watch">Watch</button>
-          <button class="drop-filter" data-drop-filter="read">Read</button>
-          <button class="drop-filter" data-drop-filter="local">Go do</button>
-          <button class="drop-filter" data-drop-filter="week">Coming up</button>
+        <div class="section-heading"><div><p class="eyebrow">THE LATEST LITTLE FINDS</p><h2>What's on our radar</h2></div></div>
+        <div class="filter-bar" data-filter-group="drop">
+            <button class="filter-button selected" data-filter="all">Everything</button>
+            <button class="filter-button" data-filter="Watch">Watch</button>
+            <button class="filter-button" data-filter="Follow">Follow</button>
+            <button class="filter-button" data-filter="Read">Read</button>
+            <button class="filter-button" data-filter="Columbia">Columbia</button>
+            <button class="filter-button" data-filter="Explore">Explore</button>
         </div>
-        <span class="drop-location">✳ COLUMBIA, SC</span>
-      </div>
-
-      <div class="section-heading drop-heading">
-        <div>
-          <span class="eyebrow">FRESHLY PICKED</span>
-          <h2>What's on <i>the list.</i></h2>
-        </div>
-        <span id="dropCount" class="drop-count"></span>
-      </div>
-      <div class="drop-grid" id="dropGrid"></div>
-      <p class="drop-disclaimer">A curated starter edition. Check linked sources for current release dates, event schedules, availability, and ticket details.</p>
+        <div class="card-grid" id="dropGrid"></div>
+        <p class="small-note">Some picks link to external websites and social profiles. Check the original source for current posts, availability and event dates.</p>
     </section>
 
     <!-- SAVED -->
     <section class="page" id="saved">
-      <div class="page-hero saved-hero">
-        <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
-        <h1>Your Saved <i>Edit.</i></h1>
-        <p>All the things you want to come back to, collected in one place.</p>
-      </div>
-      <div class="empty-saved" id="emptySaved">
-        <span>♡</span>
-        <h2>A little space for things you love.</h2>
-        <p>Tap the heart on any card to save it here.</p>
-        <button class="text-link" data-page="home">FIND SOMETHING TO SAVE ↗</button>
-      </div>
-      <div class="card-grid" id="savedGrid"></div>
+        <div class="page-banner banner-saved">
+            <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+            <h1>Things to<br><em>come back to.</em></h1>
+            <p>Your saved outfits, recipes, workouts and inspiration all in one place.</p>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">YOUR EDIT</p><h2>Saved favorites <span id="savedCount">(0)</span></h2></div></div>
+        <div class="card-grid" id="savedGrid"></div>
+        <div id="emptySaved" class="empty-state">
+            <h2>Nothing saved just yet.</h2>
+            <p>Tap the heart on anything you love and it will show up here.</p>
+            <button class="dark-button" data-page="home">EXPLORE THE EDIT ↗</button>
+        </div>
     </section>
 
-  </main>
+</main>
 
-  <footer class="site-footer">
-    <div class="footer-brand">the everyday <i>edit.</i></div>
-    <p>A little inspiration for everyday living.</p>
-    <div class="footer-links">
-      <button data-page="move">MOVE</button>
-      <button data-page="daily">DAILY EDIT</button>
-      <button data-page="recipes">RECIPES</button>
-      <button data-page="spaces">SPACES</button>
-      <button data-page="daily-drop">DAILY DROP</button>
+<footer>
+    <a class="logo" href="#" data-page="home">the everyday edit<span>.</span></a>
+    <p>A little inspiration for the everyday.</p>
+    <p class="footer-small">Made for discovering your next favorite thing.</p>
+</footer>
+
+<!-- QUIZ MODAL -->
+<div class="modal" id="quizModal">
+    <div class="modal-content">
+        <button class="modal-close" id="quizClose">✕</button>
+        <p class="eyebrow" id="quizEyebrow">THE EVERYDAY EDIT QUIZ</p>
+        <h2 id="quizTitle">Let's find your next favorite.</h2>
+        <div id="quizBody"></div>
     </div>
-    <span class="copyright">MADE FOR THE EVERYDAY ✳</span>
-  </footer>
+</div>
 
-  <script src="script.js"></script>
+<!-- RECIPE MODAL -->
+<div class="modal" id="recipeModal">
+    <div class="modal-content recipe-modal-content">
+        <button class="modal-close" id="recipeClose">✕</button>
+        <div id="recipeDetails"></div>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
