@@ -1,272 +1,43 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Everyday Edit</title>
-  <meta name="description" content="A little inspiration for everyday living.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header class="site-header">
-  <a class="wordmark" href="#" data-page="home">the everyday <span>edit.</span></a>
-  <button class="menu-toggle" id="menuToggle">☰</button>
-
-  <nav class="main-nav" id="mainNav">
-    <button data-page="move">MOVE</button>
-    <button data-page="daily">DAILY EDIT</button>
-    <button data-page="recipes">RECIPES</button>
-    <button data-page="spaces">SPACES</button>
-    <button data-page="holiday">HOLIDAY</button>
-    <button data-page="daily-drop" class="nav-highlight">THE DAILY DROP</button>
-    <button data-page="saved">SAVED <span id="savedCount">0</span></button>
-  </nav>
-
-  <button class="search-open" id="searchOpen">⌕</button>
-</header>
-
-<div class="search-panel" id="searchPanel">
-  <input id="siteSearch" type="search" placeholder="Search inspiration...">
-  <button id="searchClose">×</button>
-  <div id="searchResults" class="search-results"></div>
-</div>
-
-<main>
-
-<!-- HOME -->
-<section class="page active" id="home">
-  <div class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">A LITTLE INSPIRATION FOR EVERYDAY LIVING</p>
-      <h1>Make the everyday<br><em>a little more interesting.</em></h1>
-      <p class="hero-intro">A collection of things to try, places to go, meals to make, spaces to love and little ideas worth saving.</p>
-      <button class="dark-button" data-page="daily-drop">EXPLORE THE DAILY DROP ↗</button>
-    </div>
-    <div class="hero-image-wrap">
-      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=85" alt="Fashion inspiration">
-      <span class="image-note">A life well collected.</span>
-    </div>
-  </div>
-
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">THE EVERYDAY EDIT</p>
-      <h2>Find your next little thing.</h2>
-    </div>
-    <p>Curated inspiration for wherever the day takes you.</p>
-  </div>
-
-  <div class="feature-grid">
-    <article class="feature-card" data-page="move">
-      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="Workout">
-      <div><p class="eyebrow">01 / MOVE</p><h3>Move in a way that feels good.</h3><span>Explore workouts ↗</span></div>
-    </article>
-    <article class="feature-card" data-page="daily">
-      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion">
-      <div><p class="eyebrow">02 / DAILY EDIT</p><h3>Ideas for the plans and in-between.</h3><span>Get inspired ↗</span></div>
-    </article>
-    <article class="feature-card" data-page="recipes">
-      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85" alt="Food">
-      <div><p class="eyebrow">03 / RECIPES</p><h3>Something delicious is always a good idea.</h3><span>Find a recipe ↗</span></div>
-    </article>
-    <article class="feature-card" data-page="spaces">
-      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Interior">
-      <div><p class="eyebrow">04 / SPACES</p><h3>Spaces with a little personality.</h3><span>See the spaces ↗</span></div>
-    </article>
-  </div>
-
-  <section class="daily-drop-teaser">
-    <div>
-      <p class="eyebrow">YOUR DAILY READ</p>
-      <h2>What's new, what's next,<br><em>what's worth your time.</em></h2>
-      <p>New stories, things to watch and fun things happening this week.</p>
-      <button class="light-button" data-page="daily-drop">OPEN THE DAILY DROP ↗</button>
-    </div>
-    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1000&q=85" alt="Lifestyle editorial">
-  </section>
-</section>
-
-<!-- MOVE -->
-<section class="page" id="move">
-  <div class="page-intro">
-    <p class="eyebrow">01 / MOVE</p>
-    <h1>Find your <em>feel-good</em> movement.</h1>
-    <p>Workouts for a quick reset, a long run, or a little extra energy.</p>
-  </div>
-  <div class="filter-row">
-    <button class="filter active" data-filter="all" data-group="move">ALL</button>
-    <button class="filter" data-filter="run" data-group="move">RUN</button>
-    <button class="filter" data-filter="strength" data-group="move">STRENGTH</button>
-    <button class="filter" data-filter="at-home" data-group="move">AT HOME</button>
-    <button class="filter" data-filter="classes" data-group="move">CLASSES</button>
-  </div>
-  <div class="content-grid" id="moveGrid"></div>
-</section>
-
-<!-- DAILY EDIT -->
-<section class="page" id="daily">
-  <div class="page-intro">
-    <p class="eyebrow">02 / THE DAILY EDIT</p>
-    <h1>For the plans, <em>and the in-between.</em></h1>
-    <p>Outfits, little plans and inspiration for making an ordinary day feel special.</p>
-  </div>
-  <div class="filter-row">
-    <button class="filter active" data-filter="all" data-group="daily">ALL</button>
-    <button class="filter" data-filter="date-night" data-group="daily">DATE NIGHT</button>
-    <button class="filter" data-filter="girls-night" data-group="daily">GIRLS' NIGHT</button>
-    <button class="filter" data-filter="weekend" data-group="daily">WEEKEND</button>
-    <button class="filter" data-filter="cozy" data-group="daily">COZY</button>
-  </div>
-  <div class="content-grid" id="dailyGrid"></div>
-</section>
-
-<!-- RECIPES -->
-<section class="page" id="recipes">
-  <div class="page-intro">
-    <p class="eyebrow">03 / THE RECIPE EDIT</p>
-    <h1>Good food, <em>good mood.</em></h1>
-    <p>Easy favorites, seasonal finds and things that are simply fun to make.</p>
-  </div>
-  <div class="filter-row">
-    <button class="filter active" data-filter="all" data-group="recipes">ALL</button>
-    <button class="filter" data-filter="healthy" data-group="recipes">FRESH & FEEL-GOOD</button>
-    <button class="filter" data-filter="comfort" data-group="recipes">COZY COMFORT</button>
-    <button class="filter" data-filter="sweet" data-group="recipes">SWEET THINGS</button>
-    <button class="filter" data-filter="quick" data-group="recipes">QUICK & EASY</button>
-  </div>
-  <div class="content-grid" id="recipesGrid"></div>
-</section>
-
-<!-- SPACES -->
-<section class="page" id="spaces">
-  <div class="page-intro">
-    <p class="eyebrow">04 / THE SPACE EDIT</p>
-    <h1>A home that feels <em>like you.</em></h1>
-    <p>Collected rooms, interesting details and ideas to make a space your own.</p>
-  </div>
-  <div class="filter-row">
-    <button class="filter active" data-filter="all" data-group="spaces">ALL</button>
-    <button class="filter" data-filter="living" data-group="spaces">LIVING ROOM</button>
-    <button class="filter" data-filter="bedroom" data-group="spaces">BEDROOM</button>
-    <button class="filter" data-filter="kitchen" data-group="spaces">KITCHEN</button>
-    <button class="filter" data-filter="details" data-group="spaces">THE DETAILS</button>
-  </div>
-  <div class="content-grid" id="spacesGrid"></div>
-</section>
-
-<!-- HOLIDAY -->
-<section class="page" id="holiday">
-  <div class="holiday-hero">
-    <p class="eyebrow">A SEASONAL COLLECTION</p>
-    <h1>The <em>holiday</em> edit.</h1>
-    <p>Festive little ideas for the season — from hosting and outfits to decorating and baking.</p>
-  </div>
-  <div class="content-grid" id="holidayGrid"></div>
-</section>
-
-<!-- DAILY DROP -->
 <section class="page" id="daily-drop">
-  <div class="drop-top">
-    <div>
-      <p class="eyebrow">THE EVERYDAY EDIT PRESENTS</p>
-      <h1>The Daily <em>Drop.</em></h1>
-      <p class="drop-subtitle">A fresh edit of things to watch, read, discover and do.</p>
-    </div>
-    <div class="drop-date">
-      <span id="todayDate">TODAY</span>
-      <strong id="todayLabel">Your daily briefing</strong>
-      <small id="lastUpdated">Waiting for live updates…</small>
-    </div>
+  <div class="drop-hero">
+    <div class="drop-kicker">YOUR DAILY DOSE OF WHAT'S NEW</div>
+    <h1>The Daily <em>Drop.</em></h1>
+    <p class="drop-intro">A few things worth knowing, watching, reading, and getting out of the house for.</p>
+    <div class="drop-date" id="drop-date">THURSDAY, DECEMBER 3</div>
   </div>
 
   <div class="drop-toolbar">
-    <div class="filter-row compact">
-      <button class="drop-tab active" data-drop-tab="all">THE WHOLE EDIT</button>
-      <button class="drop-tab" data-drop-tab="watch">WATCH</button>
-      <button class="drop-tab" data-drop-tab="read">READ</button>
-      <button class="drop-tab" data-drop-tab="do">GO DO</button>
-      <button class="drop-tab" data-drop-tab="week">THIS WEEK</button>
+    <div class="drop-filters">
+      <button class="drop-filter active" data-filter="all">Everything</button>
+      <button class="drop-filter" data-filter="watch">Watch</button>
+      <button class="drop-filter" data-filter="read">Read</button>
+      <button class="drop-filter" data-filter="local">Go do</button>
+      <button class="drop-filter" data-filter="week">Coming up</button>
     </div>
-    <button id="refreshDrop" class="refresh-button">↻ REFRESH THE EDIT</button>
+    <span class="drop-location">✳ COLUMBIA, SC</span>
   </div>
 
   <div class="drop-feature">
-    <div class="drop-feature-copy">
-      <p class="eyebrow">A NOTE FOR TODAY</p>
-      <h2>A little something new<br><em>for your day.</em></h2>
-      <p>Fresh picks for your watch list, reading list and weekend plans.</p>
+    <div>
+      <span class="drop-label">THE EDITOR'S PICK</span>
+      <h2>A little holiday inspiration goes a long way.</h2>
+      <p>From decorating ideas to festive plans around Columbia, here's your nudge to make the most of December.</p>
     </div>
-    <div class="drop-feature-photo">
-      <img src="https://images.unsplash.com/photo-1519682644339-7bd6c1f3c8e2?auto=format&fit=crop&w=1000&q=85" alt="Editorial inspiration">
-    </div>
+    <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=1000" alt="Festive holiday decorations">
   </div>
 
-  <div class="drop-section" id="watchSection">
-    <div class="section-heading">
-      <div><p class="eyebrow">01 / ON THE SCREEN</p><h2>Worth a watch.</h2></div>
-      <span class="live-label">TRENDING NOW</span>
+  <div class="drop-section-heading">
+    <div>
+      <span class="drop-label">FRESHLY PICKED</span>
+      <h2>What's on the list.</h2>
     </div>
-    <div id="watchGrid" class="drop-grid"></div>
+    <span class="drop-count" id="drop-count"></span>
   </div>
 
-  <div class="drop-section" id="readSection">
-    <div class="section-heading">
-      <div><p class="eyebrow">02 / THE READING LIST</p><h2>Read something interesting.</h2></div>
-      <span class="live-label">RECENT STORIES</span>
-    </div>
-    <div id="readGrid" class="drop-grid"></div>
-  </div>
+  <div class="drop-grid" id="drop-grid"></div>
 
-  <div class="drop-section" id="doSection">
-    <div class="section-heading">
-      <div><p class="eyebrow">03 / OUT IN THE WORLD</p><h2>Go do something.</h2></div>
-      <span class="live-label">LOCAL EVENTS</span>
-    </div>
-    <div class="location-line">
-      <label for="eventCity">Find events near</label>
-      <input id="eventCity" value="Columbia">
-      <input id="eventState" value="SC" maxlength="2">
-      <button id="updateLocation">UPDATE</button>
-    </div>
-    <div id="eventGrid" class="drop-grid"></div>
-  </div>
-
-  <div class="drop-section week-section" id="weekSection">
-    <div class="section-heading">
-      <div><p class="eyebrow">04 / SAVE THE DATE</p><h2>The week ahead.</h2></div>
-      <span class="live-label">NEXT 7 DAYS</span>
-    </div>
-    <div id="weekGrid" class="week-grid"></div>
-  </div>
-
-  <p class="api-note">Live listings are provided by third-party services. Dates and details can change; always check the original listing before making plans.</p>
+  <p class="drop-footnote">
+    A curated starting lineup for December 3–6, 2026. Event details and streaming schedules can change, so check the linked source before making plans.
+  </p>
 </section>
-
-<!-- SAVED -->
-<section class="page" id="saved">
-  <div class="page-intro">
-    <p class="eyebrow">YOUR COLLECTION</p>
-    <h1>Things worth <em>keeping.</em></h1>
-    <p>Your saved ideas live here, ready whenever you need a little inspiration.</p>
-  </div>
-  <div id="savedGrid" class="content-grid"></div>
-  <p id="emptySaved" class="empty-state">Nothing saved just yet. Tap the bookmark on anything you want to keep.</p>
-</section>
-
-</main>
-
-<footer class="site-footer">
-  <a class="wordmark" href="#" data-page="home">the everyday <span>edit.</span></a>
-  <p>A little inspiration for everyday living.</p>
-  <small>© <span id="year"></span> THE EVERYDAY EDIT</small>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
-
